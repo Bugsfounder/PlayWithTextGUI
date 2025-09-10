@@ -60,10 +60,10 @@ Switch between beautiful themes for better reading/writing experience:
 
 ```bash
 # Clone this repository
-git clone https://github.com/your-username/play-with-text.git
+git clone https://github.com/Bugsfounder/PlayWithTedxtGUI.git
 
 # Navigate into project folder
-cd play-with-text
+cd PlayWithTextGUI
 
 # Run the app
 python main.py
@@ -93,3 +93,4 @@ python3 PlayWithText.py
 
 ![Python](https://img.shields.io/badge/Python-3.x-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
+
